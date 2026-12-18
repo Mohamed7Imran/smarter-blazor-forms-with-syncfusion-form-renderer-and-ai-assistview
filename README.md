@@ -35,6 +35,19 @@ dotnet restore
 
 Configure the AI service credentials required by the application.
 
+Open the `Program.cs` file and configure the Azure OpenAI credentials by replacing the placeholder values with valid service credentials.
+
+```csharp
+// Replace the placeholders with valid Azure OpenAI credentials.
+string apiKey = "your-api-key";
+string deploymentName = "your-deployment-name";
+string endpoint = "https://your-resource-name.openai.azure.com/";
+```
+
+Alternatively, configure these values using .NET User Secrets or environment variables.
+
+> **Note:** The sample is configured to use Azure OpenAI by default. Other AI services can also be integrated by customizing the sample's AI service implementation and updating the corresponding configuration.
+
 ### 4. Run the Application
 
 Start the Blazor application using the following command:
